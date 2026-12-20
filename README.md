@@ -10,3 +10,8 @@ c )le texte en clair obtenu : CODE-FORMATIF-4821 — Ne pas partager ce code.
 Capture : ![image alt](https://github.com/2475600/FormatifCS/blob/d1f98e1c8d77f8e83a60eca0a3c9ff2d6158b764/3.png)
 
 D) Le problem est que la clé de chiffrement est directement écrite dans le code source de l'application alors une personne qui décompile le programme peut facilement avoir acces a cette clé. Pour corriger ce probleme il faudrai stocker la clé de maniere sécuriser par exemple dans un gestionnaire de clé.
+
+
+2.
+
+a) Entrée saisie : %' OR 1=1 --
