@@ -16,3 +16,5 @@ D) Le problem est que la clé de chiffrement est directement écrite dans le cod
 
 a) Entrée saisie : %' OR 1=1 --
 Capture de l'effet : ![image alt](https://github.com/2475600/FormatifCS/blob/f69edf6fc188583046bc02311a0986226031d98f/4.png)
+
+b) 
