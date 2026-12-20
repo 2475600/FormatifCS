@@ -18,3 +18,5 @@ a) Entrée saisie : %' OR 1=1 --
 Capture de l'effet : ![image alt](https://github.com/2475600/FormatifCS/blob/f69edf6fc188583046bc02311a0986226031d98f/4.png)
 
 b) ![image alt](https://github.com/2475600/FormatifCS/blob/bb3b300db6636afbe7d3ac978b9409680512b0fd/5.png)
+
+d) les donne mis par luttilisateur ne sont plus vue comme des instruction mais plutot comme des simple donnée ce qui empeche une execution d'une injection SQL
