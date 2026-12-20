@@ -6,4 +6,5 @@ la façon dont le vecteur d'initialisation (IV) est généré et stocké : gén�
 
 b) Lancez CoffreNotes.exe pour qu'elle initialise sa base de données, puis localisez le fichier de base de données SQLite. Ouvrez-le avec DataGrip ou DB Browser for SQLite et affichez le contenu de la table des notes. ![image alt](https://github.com/2475600/FormatifCS/blob/90d01ccef718faf0f25b4eae49d4d1f3a19021e8/2.png)
 
-
+c )le texte en clair obtenu : CODE-FORMATIF-4821 — Ne pas partager ce code.
+Capture : ![image alt]()
